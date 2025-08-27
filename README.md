@@ -56,6 +56,10 @@ cd ~/ros/catkin_ws/src/tb_tracker/scripts
 ```
 rosrun tb_tracker tb_tracker.py
 ```
+or can use launch file:
+```
+roslaunch tb_tracker tb_compass.launch
+```
 
 3. A live compass window will appear showing the TurtleBot3 heading:
 - Red arrow points in the robot’s forward direction.

@@ -1,0 +1,15 @@
+<launch>
+    <!-- 
+        TurtleBot3 Compass Tracker Launch File
+        Launches the compass visualization node to show the robot's heading.
+    -->
+
+    <!-- Optional: allow remapping of /odom if user wants -->
+    <arg name="odom_topic" default="/odom" />
+
+    <!-- Compass node -->
+    <node pkg="tb_tracker" type="tb_tracker.py" name="turtlebot3_compass" output="screen">
+        <!-- Remap odometry topic if needed -->
+        <remap from="/odom" to="$(arg odom_topic)"/>
+    </node>
+</launch>
