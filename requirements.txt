@@ -1,0 +1,8 @@
+rospkg>=1.5.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# Note: This project requires ROS (e.g., ROS Noetic) for rospy, nav_msgs, and tf.
+# Install ROS dependencies using:
+# sudo apt install ros-<distro>-ros-base ros-<distro>-tf ros-<distro>-nav-msgs
+# Replace <distro> with your ROS distribution (e.g., noetic, melodic).
