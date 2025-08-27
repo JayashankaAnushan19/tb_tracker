@@ -81,3 +81,20 @@ chmod +x tb_tracker.py
 ## Notes
 - Tested on <b>ROS Noetic / Ubuntu 20.04</b>, but compatible with ROS2 with minor topic name adjustments.
 - Requires a GUI environment to display the matplotlib compass window. If running headless (SSH without X forwarding), consider using ```rqt_plot``` or saving frames instead.
+
+<br>
+
+## Demostration
+[![Video Demo](Demo/Cover.jpg)](Demo/TB_TRACKER.mp4)
+
+
+<br><br><br>
+---
+**- Jayashanka Anushan**  
+Robotics Engineer | Embedded Systems Developer | AI & Automation Enthusiast
+
+🔗 Connect with me:  
+[💼 LinkedIn](https://www.linkedin.com/in/jayashankaanushan)  | [📝 Medium Blog](https://medium.com/@jayasankaanushan199)  | [🌐 Portfolio Website](https://sites.google.com/view/jayashanka-anushan/home) | [💻 GitHub](https://github.com/JayashankaAnushan19)   | 
+[📧 Email](mailto:jayasankaanushan199@gmail.com) 
+
+---
